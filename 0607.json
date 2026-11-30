@@ -817,18 +817,30 @@
             ]
         }
     ],
-    "lives": [
+        "lives": [
         {
-            "name": "XIUTAN",
-            "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0",
+            "name": "国内精选",
             "type": 0,
-            "url": "https://mirror.ghproxy.com/raw.githubusercontent.com/Newtxin/iptv/main/0524.txt"
+            "url": "https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u",
+            "playerType": 2
         },
         {
-            "name": "IPV6",
+            "name": "直播ipv4",
             "type": 0,
-            "url": "https://mirror.ghproxy.com/raw.githubusercontent.com/Newtxin/iptv/main/0525.m3u",
-            "playerType": 1
+            "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+            "playerType": 2
+        },
+        {
+            "name": "直播ipv6",
+            "type": 0,
+            "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv6/result.m3u",
+            "playerType": 2
+        },
+        {
+            "name": "ipv6-2",
+            "type": 0,
+            "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+            "playerType": 2
         }
     ]
 }
