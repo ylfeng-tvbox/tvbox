@@ -10,7 +10,8 @@
     {"key":"jszyapi","name":"极速资源","type":1,"api":"https://jszyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"xinlangapi","name":"新狼资源","type":1,"api":"https://api.xinlangapi.com/xinlangapi.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"dyttzyapi","name":"电影天堂","type":1,"api":"https://caiji.dyttzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
-    {"key":"360zy","name":"360资源","type":1,"api":"https://360zy.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1}
+    {"key":"360zy","name":"360资源","type":1,"api":"https://360zy.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"无水印采集","name":"🐝┃纯净┃采集","type":1,"api":"https://api.wsyzy.net/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1,"categories":["国产剧","欧美剧","香港剧","韩剧","台湾剧","日剧","海外剧","泰剧","动作片","喜剧片","科幻片","恐怖片","爱情片","剧情片","惊悚片","战争片","动漫电影","国产动漫","日韩动漫","欧美动漫","年代穿越","反转爽剧","古装仙侠","现代都市","女频恋爱","漫剧","有声动漫","大陆综艺","日韩综艺","港台综艺","欧美综艺"]}
   ],
   "lives": [
     {"name":"★4K专区 (3台·ffmpeg实测3840x2160)","url":"https://gist.githubusercontent.com/yifanwang-yet/c2c9263066c0c5d20f50ce9b31d40e7e/raw/libretv-4k.m3u"},
