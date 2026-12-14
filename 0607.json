@@ -1563,7 +1563,9 @@
       ]
     }
   ],
-  "lives": [
+  "lives": [{"name":"IPTV-Collector国内","type":0,"url":"https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u"},
+{"name":"zbds-IPTV4","type":0,"url":"https://live.zbds.top/tv/iptv4.m3u"},
+{"name":"Collect-IPTV优选","type":0,"url":"https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u"},
     {
       "name": "★4K专区 (3台)",
       "type": 0,
