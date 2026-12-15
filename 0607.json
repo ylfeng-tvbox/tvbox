@@ -1563,68 +1563,7 @@
       ]
     }
   ],
-  "lives": [{"name":"IPTV-Collector国内","type":0,"url":"https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u"},
-{"name":"zbds-IPTV4","type":0,"url":"https://live.zbds.top/tv/iptv4.m3u"},
-{"name":"Collect-IPTV优选","type":0,"url":"https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u"},
-    {
-      "name": "★4K专区 (3台)",
-      "type": 0,
-      "url": "https://gist.githubusercontent.com/yifanwang-yet/c2c9263066c0c5d20f50ce9b31d40e7e/raw/libretv-4k.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "zbds IPTV4 (521台)",
-      "type": 0,
-      "url": "https://live.zbds.top/tv/iptv4.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "vbskycn IPTV4",
-      "type": 0,
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "iptv-org 中国大陆",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "aptv 综合源",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "YanG 综合源 (123台)",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "国内精选",
-      "type": 0,
-      "url": "https://chaniug.github.io/IPTV-Collector/iptv-cn.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "直播ipv4",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "直播ipv6",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv6/result.m3u",
-      "playerType": 2
-    },
-    {
-      "name": "ipv6-2",
-      "type": 0,
-      "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
-      "playerType": 2
-    }
-  ]
+  "lives": [
+{"name":"zbds-IPTV4","type":0,"url":"https://live.zbds.top/tv/iptv4.m3u"}
+],
 }
